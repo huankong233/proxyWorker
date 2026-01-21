@@ -1,0 +1,6 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "proxy-worker"
+main = "src/worker.js"
+compatibility_date = "2024-07-22"
+[placement]
+mode = "smart"
